@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery | Shree Madiwaleshwar Mahamath</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    .gallery-container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .gallery-container h2 {
+      text-align: center;
+      color: #e24343;
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery-item {
+      border-radius: 8px;
+      overflow: hidden;
+      background: #fff8e6;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.02);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-item p {
+      padding: 12px;
+      font-size: 16px;
+      color: #5a3824;
+      text-align: center;
+      background-color: #fff0d6;
+    }
+
+    @media (max-width: 600px) {
+      .gallery-item img {
+        height: 180px;
+      }
+    }
+    /* Mobile Responsive Enhancements for Gallery Page */
+@media (max-width: 768px) {
+  .top-bar {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .top-bar img.temple-logo {
+    max-width: 80px;
+    height: auto;
+    margin-bottom: 10px;
+  }
+
+  .top-bar h1 {
+    font-size: 20px;
+  }
+
+  .lang-switch {
+    margin-top: 10px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  .gallery-container {
+    padding: 10px;
+  }
+
+  .gallery-container h2 {
+    font-size: 24px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .gallery-item img {
+    height: auto;
+  }
+
+  footer div {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  footer div > div {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  footer h2 {
+    font-size: 18px;
+  }
+
+  footer p {
+    font-size: 14px;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="top-bar">
+      <img src="logo.png" alt="Temple Logo" class="temple-logo"/>
+      <h1>SHREE MADIWALESHWAR MAHAMATH</h1>
+      <div class="lang-switch">
+        <button class="lang-btn active">English</button>
+        <button class="lang-btn">ಕನ್ನಡ</button>
+      </div>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="news.html">News & Media</a></li>
+        <li><a href="social.html">Social Work</a></li>
+        <li><a href="event.html">Events</a></li>
+        <li><a href="donation.html">Donation</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Gallery Section -->
+  <section class="gallery-container">
+    <h2>📸 Gallery</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="images/g1.png" alt="Temple View">
+        
+      </div>
+      <div class="gallery-item">
+        <img src="images/g2.png" alt="Spiritual Session">
+       
+      </div>
+      <div class="gallery-item">
+        <img src="images/g3.png" alt="Community Services">
+       
+      </div>
+      <div class="gallery-item">
+        <img src="images/g4.png" alt="School Function">
+       
+      </div>
+      <div class="gallery-item">
+        <img src="images/g.png" alt="Cultural Event">
+       
+      </div>
+      <div class="gallery-item">
+        <img src="images/g6.png" alt="Evening Pooja">
+        
+      </div>
+      <div class="gallery-item">
+        <img src="images/g10.png" alt="Mantapa Function">
+       
+      </div>
+      <div class="gallery-item">
+        <img src="images/g8.png" alt="Volunteers">
+        
+      </div>
+      <div class="gallery-item">
+        <img src="images/g9.png" alt="Event Decorations">
+    
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="background-color: #222; color: #fff; padding: 40px 20px; font-family: 'Segoe UI', sans-serif;">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; max-width: 1200px; margin: auto;">
+      <div style="flex: 1 1 300px; margin-bottom: 20px;">
+        <h2 style="color: #fdd835; font-size: 22px; margin-bottom: 10px;">📍 Temple Address</h2>
+        <p style="line-height: 1.7;">
+          Madiwaleswar Math,<br>
+          Yedrami, Dist.Kalaburagi- 585325,<br>
+          Karnataka, India
+        </p>
+      </div>
+      <div style="flex: 1 1 300px; margin-bottom: 20px;">
+        <h2 style="color: #fdd835; font-size: 22px; margin-bottom: 10px;">🕉️ Pooja Timings</h2>
+        <p style="line-height: 1.7;">
+          Mon - Fri: 8am - 6pm<br>
+          Saturday: 8am - 6pm<br>
+          Sunday: 8am - 6pm
+        </p>
+      </div>
+      <div style="flex: 1 1 300px;">
+        <h2 style="color: #fdd835; font-size: 22px; margin-bottom: 10px;">📞 Contact & Social</h2>
+        <p style="line-height: 1.7;">
+          Phone: +91 98765 43210<br>
+          Email: contact@mahamath.org
+        </p>
+        <div style="margin-top: 10px;">
+          <a href="#" style="color: #fdd835; margin-right: 15px;"><i class="fab fa-facebook fa-lg"></i></a>
+          <a href="#" style="color: #fdd835; margin-right: 15px;"><i class="fab fa-instagram fa-lg"></i></a>
+          <a href="#" style="color: #fdd835;"><i class="fab fa-youtube fa-lg"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr style="margin: 30px 0; border: 1px solid #444;">
+    <p style="text-align: center; color: #aaa;">© 2025 Shree Madiwaleshwar Mahamath. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

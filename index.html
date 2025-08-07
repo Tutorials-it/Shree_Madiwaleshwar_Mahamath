@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shree Madiwaleshwar Mahamath</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff6e5;
+      color: #333;
+    }
+
+    header {
+      background: white;
+      padding-bottom: 0;
+      border-bottom: 2px solid orange;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 2%;
+      flex-wrap: wrap;
+    }
+
+    .temple-logo {
+      width: 70px;
+      height: 70px;
+    }
+
+    .top-bar h1 {
+      font-size: 22px;
+      color: #e24343;
+      font-weight: bold;
+      text-align: center;
+      flex-grow: 1;
+    }
+
+    .lang-switch {
+      display: flex;
+      gap: 5px;
+    }
+
+    .lang-btn {
+      background-color: #f6e9c4;
+      border: none;
+      padding: 5px 10px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .lang-btn.active {
+      background-color: #f1c40f;
+    }
+
+    nav {
+      background-color: orange;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    nav ul li a {
+      display: block;
+      padding: 14px 20px;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      background-color: #ffd180;
+      color: #222;
+    }
+
+    .slider-section {
+      background: #ffa94d;
+      padding: 30px 0;
+    }
+
+    .slider-container {
+      position: relative;
+      max-width: 95%;
+      margin: auto;
+      overflow: hidden;
+    }
+
+    .slider-track {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+      gap: 20px;
+    }
+
+    .slide {
+      width: 280px;
+      height: 380px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #555;
+      cursor: pointer;
+    }
+
+    .slider-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: #fff8e1;
+      border: none;
+      font-size: 24px;
+      padding: 10px;
+      cursor: pointer;
+      z-index: 10;
+      border-radius: 50%;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .slider-btn.left { left: 10px; }
+    .slider-btn.right { right: 10px; }
+
+    .preview-container {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.8);
+      justify-content: center;
+      align-items: center;
+      z-index: 999;
+    }
+
+    .preview-container.active {
+      display: flex;
+    }
+
+    .preview-overlay {
+      position: relative;
+    }
+
+    .preview-image {
+      max-width: 90vw;
+      max-height: 90vh;
+      border-radius: 10px;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: -20px;
+      right: -20px;
+      font-size: 30px;
+      color: white;
+      background: red;
+      border-radius: 50%;
+      width: 35px;
+      height: 35px;
+      text-align: center;
+      line-height: 35px;
+      cursor: pointer;
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 40px 15px;
+    }
+
+    footer h2 {
+      color: #fdd835;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    footer p {
+      line-height: 1.7;
+    }
+
+    .footer-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .footer-column {
+      flex: 1 1 300px;
+      margin-bottom: 20px;
+      padding: 0 10px;
+    }
+
+    .social-icons a {
+      color: #fdd835;
+      margin-right: 15px;
+    }
+
+    @media (max-width: 768px) {
+      .top-bar h1 {
+        font-size: 18px;
+      }
+      .slide {
+        width: 250px;
+        height: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="top-bar">
+      <img src="logo.png" alt="Temple Logo" class="temple-logo"/>
+      <h1>SHREE MADIWALESHWAR MAHAMATH</h1>
+      <div class="lang-switch">
+        <button class="lang-btn active">English</button>
+        <button class="lang-btn">ಕನ್ನಡ</button>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="news.html">News & Media</a></li>
+        <li><a href="social.html">Social Work</a></li>
+        <li><a href="event.html">Events</a></li>
+        <li><a href="donation.html">Donation</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Slider Section -->
+  <section class="slider-section">
+    <div class="slider-container">
+      <button class="slider-btn left" onclick="prevSlide()">&#10094;</button>
+      <div class="slider-track">
+        <img src="images/slide1.png" class="slide">
+        <img src="images/slide2.png" class="slide">
+        <img src="images/slide3.png" class="slide">
+        <img src="images/slide4.png" class="slide">
+        <img src="images/slide5.png" class="slide">
+        <img src="images/slide6.png" class="slide">
+      </div>
+      <button class="slider-btn right" onclick="nextSlide()">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- Preview Modal -->
+  <div class="preview-container">
+    <div class="preview-overlay">
+      <span class="close-btn">&times;</span>
+      <img class="preview-image" src="" alt="Preview" />
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <!-- Address -->
+      <div class="footer-column">
+        <h2>📍 Temple Address</h2>
+        <p>
+          Madiwaleswar Math,<br>
+          Yedrami, Dist.Kalaburagi - 585325,<br>
+          Karnataka, India
+        </p>
+      </div>
+
+      <!-- Pooja Timings -->
+      <div class="footer-column">
+        <h2>🕉️ Pooja Timings</h2>
+        <p>
+          Mon - Fri: 8am - 6pm<br>
+          Saturday: 8am - 6pm<br>
+          Sunday: 8am - 6pm
+        </p>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-column">
+        <h2>📞 Contact & Social</h2>
+        <p>
+          Phone: +91 98765 43210<br>
+          Email: contact@mahamath.org
+        </p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook fa-lg"></i></a>
+          <a href="#"><i class="fab fa-instagram fa-lg"></i></a>
+          <a href="#"><i class="fab fa-youtube fa-lg"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr style="margin: 30px 0; border: 1px solid #444;">
+    <p style="color: #aaa;">© 2025 Shree Madiwaleshwar Mahamath. All rights reserved.</p>
+  </footer>
+
+  <!-- Script -->
+  <script>
+    let currentIndex = 0;
+    let autoSlideInterval;
+
+    window.onload = function () {
+      const slides = document.querySelectorAll(".slide");
+      const track = document.querySelector(".slider-track");
+
+      function updateSlider() {
+        const slideWidth = slides[0].clientWidth + 20;
+        track.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
+      }
+
+      window.prevSlide = function () {
+        if (currentIndex > 0) {
+          currentIndex--;
+          updateSlider();
+        }
+      }
+
+      window.nextSlide = function () {
+        if (currentIndex < slides.length - 3) {
+          currentIndex++;
+        } else {
+          currentIndex = 0;
+        }
+        updateSlider();
+      }
+
+      autoSlideInterval = setInterval(nextSlide, 4000);
+
+      const previewContainer = document.querySelector(".preview-container");
+      const previewImg = previewContainer.querySelector(".preview-image");
+      const closeBtn = previewContainer.querySelector(".close-btn");
+
+      slides.forEach(slide => {
+        slide.addEventListener("click", () => {
+          previewImg.src = slide.src;
+          previewContainer.classList.add("active");
+          clearInterval(autoSlideInterval);
+        });
+      });
+
+      closeBtn.addEventListener("click", () => {
+        previewContainer.classList.remove("active");
+        autoSlideInterval = setInterval(nextSlide, 4000);
+      });
+
+      previewContainer.addEventListener("click", (e) => {
+        if (e.target.classList.contains("preview-container")) {
+          previewContainer.classList.remove("active");
+          autoSlideInterval = setInterval(nextSlide, 4000);
+        }
+      });
+    }
+  </script>
+</body>
+</html>

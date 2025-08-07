@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Social Work | Shree Madiwaleshwar Mahamath</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    @media (max-width: 768px) {
+  .top-bar {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .top-bar h1 {
+    font-size: 20px;
+  }
+
+  .temple-logo {
+    width: 60px;
+    height: 60px;
+  }
+
+  .lang-switch {
+    justify-content: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+
+  nav ul li a {
+    padding: 10px;
+    text-align: center;
+  }
+
+  .slider-container {
+    max-width: 100%;
+    padding: 0 10px;
+  }
+
+  .slide {
+    width: 100%;
+    height: auto;
+  }
+
+  .social-work-section {
+    padding: 20px 10px;
+  }
+
+  .social-content p {
+    font-size: 1rem;
+  }
+
+  .support-btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+  }
+
+  footer > div {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  footer h2 {
+    font-size: 18px;
+  }
+
+  footer p {
+    font-size: 14px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+    .gallery-container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .gallery-container h2 {
+      text-align: center;
+      color: #e24343;
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery-item {
+      border-radius: 8px;
+      overflow: hidden;
+      background: #fff8e6;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.02);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-item p {
+      padding: 12px;
+      font-size: 16px;
+      color: #5a3824;
+      text-align: center;
+      background-color: #fff0d6;
+    }
+
+    @media (max-width: 600px) {
+      .gallery-item img {
+        height: 180px;
+      }
+    }
+    .news-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.news-container h2 {
+  text-align: center;
+  color: #e24343;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+.news-card {
+  background: #fff8e6;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.news-card:hover {
+  transform: scale(1.02);
+}
+
+.news-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.news-card h3 {
+  margin: 15px;
+  font-size: 20px;
+  color: #6b3a1d;
+}
+
+.news-card p {
+  margin: 0 15px 15px;
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+}
+.single-news-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.single-news-image img {
+  max-width: 100%;
+  width: 80%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+}
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff6e5;
+      color: #333;
+    }
+
+    header {
+      background: white;
+      padding-bottom: 0;
+      border-bottom: 2px solid orange;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 2%;
+    }
+
+    .temple-logo {
+      width: 80px;
+      height: 80px;
+    }
+
+    .top-bar h1 {
+      font-size: 28px;
+      color: #e24343;
+      font-weight: bold;
+      text-align: center;
+      flex-grow: 1;
+    }
+
+    .lang-switch {
+      display: flex;
+      gap: 5px;
+    }
+
+    .lang-btn {
+      background-color: #f6e9c4;
+      border: none;
+      padding: 5px 10px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .lang-btn.active {
+      background-color: #f1c40f;
+    }
+
+    nav {
+      background-color: orange;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    nav ul li a {
+      display: block;
+      padding: 14px 20px;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      background-color: #ffd180;
+      color: #222;
+    }
+
+    .slider-section {
+      background: #ffa94d;
+      padding: 30px 0;
+    }
+
+    .slider-container {
+      position: relative;
+      max-width: 90%;
+      margin: auto;
+      overflow: hidden;
+    }
+
+    .slider-track {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+      gap: 20px;
+    }
+
+    .slide {
+      width: 300px;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #555;
+      cursor: pointer;
+    }
+
+    .slider-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: #fff8e1;
+      border: none;
+      font-size: 24px;
+      padding: 10px;
+      cursor: pointer;
+      z-index: 10;
+      border-radius: 50%;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .slider-btn.left { left: 10px; }
+    .slider-btn.right { right: 10px; }
+
+    .preview-container {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.8);
+      justify-content: center;
+      align-items: center;
+      z-index: 999;
+    }
+
+    .preview-container.active {
+      display: flex;
+    }
+
+    .preview-overlay {
+      position: relative;
+    }
+
+    .preview-image {
+      max-width: 90vw;
+      max-height: 90vh;
+      border-radius: 10px;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: -20px;
+      right: -20px;
+      font-size: 30px;
+      color: white;
+      background: red;
+      border-radius: 50%;
+      width: 35px;
+      height: 35px;
+      text-align: center;
+      line-height: 35px;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #e24343;
+      color: white;
+      text-align: center;
+      padding: 30px 15px 20px;
+      font-size: 14px;
+    }
+
+    .footer-section {
+      margin-bottom: 20px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    .social-work-section {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.social-work-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.social-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.social-content img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.social-content p {
+  margin: 20px 0;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.support-btn {
+  background-color: #007BFF;
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.support-btn:hover {
+  background-color: #0056b3;
+}
+
+
+
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="top-bar">
+      <img src="logo.png" alt="Temple Logo" class="temple-logo"/>
+      <h1>SHREE MADIWALESHWAR MAHAMATH</h1>
+      <div class="lang-switch">
+        <button class="lang-btn active">English</button>
+        <button class="lang-btn">ಕನ್ನಡ</button>
+      </div>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="news.html">News & Media</a></li>
+        <li><a href="social.html" class="active">Social Work</a></li>
+        <li><a href="event.html">Events</a></li>
+        <li><a href="donation.html">Donation</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- News & Media Section -->
+<!-- News & Media Section -->
+<!-- Social Work Section -->
+<section class="social-work-section">
+  <h2>Our Social Work</h2>
+  <div class="social-content">
+    <!-- <img src="images/social.png" alt="Social Work Image"> -->
+    <p>
+     Schools and Colleges are running under Madiwaleswar Math. Madiwaleswar Kalyan Mantapa is run under the Madiwaleswar Math Organization. 
+
+​
+
+Medical Camps:-
+
+Medical Camps are arranged in the Math Premises for many diseases. Guidance and checkup is provided to all visitors without any charge.
+
+
+Show your active participation in supporting us.
+
+Thank You
+    </p>
+    <a href="donation.html"><button class="support-btn">Support Us</button></a>
+  </div>
+</section>
+
+
+
+  <footer style="background-color: #222; color: #fff; padding: 40px 20px; font-family: 'Segoe UI', sans-serif;">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; max-width: 1200px; margin: auto;">
+      <div style="flex: 1 1 300px; margin-bottom: 20px;">
+        <h2 style="color: #fdd835; font-size: 22px; margin-bottom: 10px;">📍 Temple Address</h2>
+        <p style="line-height: 1.7;">
+          Madiwaleswar Math,<br>
+          Yedrami, Dist.Kalaburagi- 585325,<br>
+          Karnataka, India
+        </p>
+      </div>
+      <div style="flex: 1 1 300px; margin-bottom: 20px;">
+        <h2 style="color: #fdd835; font-size: 22px; margin-bottom: 10px;">🕉️ Pooja Timings</h2>
+        <p style="line-height: 1.7;">
+          Mon - Fri: 8am - 6pm<br>
+          Saturday: 8am - 6pm<br>
+          Sunday: 8am - 6pm
+        </p>
+      </div>
+      <div style="flex: 1 1 300px;">
+        <h2 style="color: #fdd835; font-size: 22px; margin-bottom: 10px;">📞 Contact & Social</h2>
+        <p style="line-height: 1.7;">
+          Phone: +91 98765 43210<br>
+          Email: contact@mahamath.org
+        </p>
+        <div style="margin-top: 10px;">
+          <a href="#" style="color: #fdd835; margin-right: 15px;"><i class="fab fa-facebook fa-lg"></i></a>
+          <a href="#" style="color: #fdd835; margin-right: 15px;"><i class="fab fa-instagram fa-lg"></i></a>
+          <a href="#" style="color: #fdd835;"><i class="fab fa-youtube fa-lg"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr style="margin: 30px 0; border: 1px solid #444;">
+    <p style="text-align: center; color: #aaa;">© 2025 Shree Madiwaleshwar Mahamath. All rights reserved.</p>
+  </footer>
+
+</body>
+</html> 
